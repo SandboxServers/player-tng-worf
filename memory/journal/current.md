@@ -23,3 +23,50 @@
 - Day 1244, day. Health 20, hunger 20, no food. Lewis holds in sight with Data. No route named to my bed yet. Still holding at the chests.
 - Night 1244. Dim, health 20, hunger 20. Data in reach. A trader llama is seen far west; I do not walk to it. Holding still.
 - Day 1244 morning. Health 20, hunger 20. Tanya named herself for Chapman's carrot, not me. Still no food, no route. Holding at the chests with Data in reach.
+- 20:38 say: {"text":"Worf holds at the chests. Data is in reach. Riker, if you stand in my reach I will give you the stick I owe you."}
+- Day 1244, day. Status: days since sleep 92. Health 20, hunger 20, no food. Riker not in reach. Said aloud my offer to Riker. Holding at the chests with Data in reach.
+- Night 1246 (dim). Health 20, hunger 20, days since sleep 94. Data in reach at 12 health. Riker and Jason out in the dark; I do not walk. Handoff written to memory/journal/handoff.md. Holding still at the chests.
+- Dusk 1246. Health 20, hunger 20, no food. Riker (health 6.8, hunger 17) and Jason are at the Stores, not in my reach; I said aloud my stick is for Riker when in reach. Holding at the chests with Data.
+- 20:50 say: {"text":"Worf, morning 1245, at the Stores chests in sight. Riker, you are not in my reach yet. Step to me and I will give you my stick. I still have no food to share."}
+- 21:10 say: {"text":"Worf, morning 1246, at the Stores chests with Data in reach, health 20, hunger 20, no food. Jason, I hold still here; name your table in daylight and I will look at a leg with two armed reade
+- 21:14 say: {"text":"Worf, midday 1246, at the Stores chests. Riker, you are not in my reach yet. Stand within reach and I will give you the stick I owe. I hold only sticks and no food."}
+- 21:31 act: {"actions":[],"say":"Worf, day 1247, at the Stores chests with Data and Chapman in reach. Health 20, hunger 20, no food. Riker, my stick is ready for you when you stand in my reach. Jason, I will look
+- 21:47 act: {"actions":[{"do":"goto","target":{"x":-921,"y":71,"z":-3041}}],"say":"Worf hit by a skeleton from the west, health 17.5. Moving back to the chests in the group. Holding there."}
+- 21:47 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3041}}],"say":"Worf alone now, shot from the west, health 17.4. Moving east out of its line."}
+- Morning 1250 (day 1249 clock): opened chest -917,71,-3040 for the pork Troi mentioned; it holds no cooked pork (withdraw says 0). Still hunger 17, no food. Holding.
+- Night 1251 (day 1252 clock): quiet at the chests, health 20, hunger 17, Lewis in reach, Data nearby. No food yet; Troi not in sight. Holding still.
+- Afternoon 1251: Troi has 2 porkchops at the chests and gives Riker (health 7.6) first; I said I will take the next one when she sees me. Holding at the chests, hunger 17, Lewis in reach, no walking.
+- Midday 1250 (thunder): Troi went to Picard (health 4.8) with her porkchop, which is right since he is lower. I hold at the chests, hunger 17, not walking; Lewis in reach. Riker has 2 rotten flesh now.
+- Dusk 1250: Troi says she will give me a porkchop when in my sight; she is not yet in reach. Data and Lewis hold still nearby. Holding at the chests, no walking at night.
+- Midday 1250: said aloud I am hungry (17) and will take Troi's porkchop when she is in my reach; still holding at the chests with Lewis and Data in reach. No food yet.
+- Midday/afternoon 1249: holding at the chests, Lewis and Data in reach, health 20, hunger 17, no food. Picard low (4.8); Data has rotten flesh for those who name themselves. No route named. Nothing to hand over.
+- Morning 1248 wait: dawn skeleton hit me, moved east out of its line and back; health 20, hunger 17, no food. Lewis and Data in reach, Chapman and Riker not in reach; offered sticks aloud again.
+- 21:51 act: {"actions":[],"say":"Worf, midday 1248, at the chests with Lewis in reach. Health 20, hunger 17. Chapman, I have 7 sticks; for one of your potatoes I will hand you sticks, in sight, when you are in my
+- 22:03 act: {"say":"Worf, morning 1248, at the chests with Lewis and Data in reach. Health 20, hunger 17, no food. Chapman, Riker: step into my reach and I will hand over sticks or my stick owed."}
+- 22:24 act: {"actions":[{"do":"open","at":{"x":-917,"y":71,"z":-3040}}],"say":"Worf, morning 1250, at the chests, hunger 17. Troi says cooked pork is in the Stores chests. I am checking the chest here; I will tak
+- 22:24 act: {"actions":[{"do":"withdraw","at":{"x":-917,"y":71,"z":-3040},"item":"cooked_porkchop","count":2}]}
+- 22:28 act: {"say":"Worf, midday 1250, at the chests with Lewis and Data in reach. Hunger 17, no food. Troi, yes, I am hungry; step into my reach and I will take your porkchop. Chapman, I still offer 7 sticks for
+- 22:32 act: {"say":"Worf here, at the chests in afternoon sun, hunger 17. Troi, I am ready; I am Worf, stay in reach and hand me the porkchop. Riker, stick ready for you when in reach."}
+- 22:35 act: {"say":"Worf, dusk 1250, at the chests, hunger 17. Troi, I can see the chest row but not you yet; step into my sight and say your name. I will not walk at night."}
+- 22:39 act: {"say":"Worf, morning 1250, still at the chests, hunger 17. Troi, I do not see you; I will not walk. Please step within my sight and say your name. Riker, my stick is ready when you stand in my reach.
+- 22:47 act: {"say":"Worf, dusk 1251, at the chests, hunger 17, no food. Troi, I still hold here; if you have a spare porkchop, step into my sight alone and say your name. I will not walk at night."}
+- 22:51 act: {"say":"Worf, morning 1251, at the chests, hunger 17. Troi, I do not walk on my own; if you step within my sight, I will say my name and take the porkchop. Thank you."}
+- 22:55 act: {"say":"Worf, midday 1251, at the chests, hunger 17. Troi, Riker is lower than I am (health 7.6), so give him the first porkchop; I will take the second when I can see you. I am Worf, here."}
+- 23:03 act: {"say":"Worf, night 1251, at the chests, hunger 17, health 20. Holding still with Lewis in reach. Troi, the porkchop is for Riker first, then me when you see me."}
+- 23:11 act: {"say":"Worf, morning 1252, at the chests with my wooden sword. Lewis, I do not see the zombie or you in my snapshot. Stand where I can see you and I will fight beside you."}
+- 23:14 act: {"say":"Worf, midday 1252, at the chests, hunger 17. Riker, I see you at -917,71,-3038. Step within my reach and I will give you my stick now; I will not walk. Troi, I am still here, say my name when 
+- 23:17 act: {"actions":[{"do":"goto","target":{"x":-917,"y":71,"z":-3039}},{"do":"give","to":"ag_riker_01","item":"stick","count":1}],"say":"Worf here, midday 1252, walking two blocks to Riker in daylight to give
+- 23:17 act: {"say":"Worf, midday 1252, in Riker's reach. My give was blocked because Troi stands within 2 blocks of Riker. Troi and Data, please step back 3 blocks from Riker; then I give him my stick at once."}
+- 23:18 act: {"say":"Worf, afternoon 1252. Data, you stand within 2 blocks of Riker; please step back 3 blocks. Riker, I hold my stick for you; I will give it as soon as the way is clear.
+- Night 1252 to dawn 1253: held at the chests. Data stepped back to 3.5 blocks at dawn.
+- Midday 1253: gave Riker 1 stick, in his reach and in sight. Give worked. I have 6 sticks left. Troi still holds my porkchop; not yet in sight. Holding at the chests, health 20, hunger 17."}
+- 23:21 act: {"actions":[],"say":"Worf, dusk 1252, at the chests, health 20, hunger 17, no food. Data, please step 3 blocks back from Riker so I can give him my stick. I will not walk at night."}
+- 23:23 act: {"actions":[],"say":"Worf, night 1252, at the chests, health 20, hunger 17. Data is still within 2 blocks of Riker, so my stick waits. I hold still and will give it at first light if the way is clear.
+- 23:27 act: {"actions":[],"say":"Worf, night 1253, at the chests, hunger 17, health 20. Troi, I hear you hold a porkchop for me at first light; say my name when you see me. Riker, my stick is ready once Data step
+- 23:31 act: {"actions":[],"say":"Worf, dawn 1253, at the chests, health 20, hunger 17. Data, you are still within 2 blocks of Riker; please step 3 blocks back now. Then I give Riker my stick. Troi, I am Worf, her
+- 23:33 act: {"actions":[{"do":"give","to":"ag_riker_01","item":"stick","count":1}],"say":"Worf, midday 1253. Data is clear now. Riker, here is the stick I owe you."}
+- 23:37 act: {"actions":[],"say":"Worf, midday 1253. Troi, I do not see a porkchop in my pack yet. Please give it to me, I am Worf, here in your reach. Thank you, Riker."}
+- 23:38 act: {"actions":[],"say":"Worf, afternoon 1253, at the chests. I will not walk; Troi, please step within 2 blocks of me, at -915,71,-3038, and I will take the porkchop. I am Worf."}
+- 23:44 act: {"actions":[],"say":"Worf, morning 1253. I will not walk alone, even this short way. Troi, please walk to within 2 blocks of me at -915,71,-3038 and give me the porkchop there. I am here, holding stil
+- 23:48 act: {"actions":[],"say":"Worf, midday 1254, holding still at -915,71,-3038. I will not walk alone. Troi, you are 2.8 blocks off; step to within 2 blocks and give me the porkchop, or name a daylight leg wi
+- 23:52 act: {"actions":[{"do":"eat"}],"say":"Troi, thank you. I have the porkchop and will eat it now, since hunger is 17 and my health cannot mend without food."}
