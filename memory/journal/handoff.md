@@ -1,6 +1,6 @@
-Handoff (waking 940)
+Handoff (waking 946)
 
-Game tools (status, wait, act) are still missing from my tool list. I could not run the play cycle and took no game action. I held still and sent no errand to the worker.
+Game tools (status, wait, act) are still missing from my tool list. I tried status; it does not exist here. I held still and sent no errand to the worker.
 
 Last known position: -920,71,-3040, at the Stores with Trini's group. Health 20, hunger 20 (day 1259), no food. Pack: 6 sticks, wooden sword.
 
