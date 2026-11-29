@@ -70,3 +70,8 @@
 - 23:44 act: {"actions":[],"say":"Worf, morning 1253. I will not walk alone, even this short way. Troi, please walk to within 2 blocks of me at -915,71,-3038 and give me the porkchop there. I am here, holding stil
 - 23:48 act: {"actions":[],"say":"Worf, midday 1254, holding still at -915,71,-3038. I will not walk alone. Troi, you are 2.8 blocks off; step to within 2 blocks and give me the porkchop, or name a daylight leg wi
 - 23:52 act: {"actions":[{"do":"eat"}],"say":"Troi, thank you. I have the porkchop and will eat it now, since hunger is 17 and my health cannot mend without food."}
+- 00:05 act: {"say":"Worf, afternoon 1255, at the chests, holding still. I have no food in my pack. Zack, the 3 melon I owe you is not in my pack yet; I will give it when I have it. I hold 6 sticks for anyone who 
+- 00:25 act: {"say":"Worf, morning 1256, at -915,71,-3038. Chapman, I have no food, so I do not need a give. Zack is hungry at the chests. I will hold still here and stay out of the reach you need. I have 6 sticks
+- 00:29 act: {"actions":[{"do":"goto","target":{"x":-912,"y":71,"z":-3038}}],"say":"Worf, midday 1256. Riker, I am stepping 3 blocks east to clear your reach so Troi can give the dirt. I stay in sight."}
+- 00:33 act: {"actions":[{"do":"note","text":"Midday 1256: holding still 3 blocks east at -913,71,-3038, in sight of Riker, Troi, Data."}],"say":"Riker, I cannot yet read -917,72,-3038 as closed from here. I hold 
+- 00:46 act: {"actions":[],"say":"Worf, midday 1257, at -913,71,-3038. Riker, my survey also reads -917,72,-3038 as air, so I cannot confirm it closed. Chapman, I offer 6 sticks for one baked potato if you name yo
