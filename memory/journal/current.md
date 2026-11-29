@@ -92,3 +92,20 @@
 - Day 1307-1308: held at the Stores through night and dusk, sword in pack, no walk. Billy got a potato from Rocky (Billy health 9 now); Deanna still at health 2, asked for food. I had none to give. Said so at dusk 1308.
 - 17:38 act: {"say":"Worf at the Stores, dawn 1307, health 20, no food. Billy and Deanna, you are hurt: I have no food to give, only 6 sticks. Say your name and come within 2 blocks if you need them.","intent":{"g
 - 17:51 act: {"say":"Worf at the Stores, dusk 1308. Health 20, hunger 20, no food. I hold still here in the dark and will not walk. Sword in my pack."}
+- 18:03 act: {"say":"Worf here, at the Stores, night 1308. Health 20, hunger 20, no food. Holding still in company, no walking in the dark. Trini, when you name a daylight leg, I will go if it includes me.","actio
+- 18:24 act: {"actions":[{"do":"use","at":{"x":-920,"y":70,"z":-3040},"item":"wooden_sword"}],"say":"Worf here, at the Stores, night. Holding with Clark and Picard, sword in hand now. Stay in company."}
+- 18:24 act: {"actions":[{"do":"use","at":{"x":-919,"y":71,"z":-3040},"item":"wooden_sword"}]}
+- 18:28 act: {"say":"Worf here, at the Stores, day 1310. Health 20, hunger 20, no food, sword in pack. Trini, if you name a daylight leg that includes me, I will walk it with the group.","actions":[]}
+- 19:16 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Worf at the chests, sword in pack, not in hand. Zombie is 9 west; I will not walk in the dark. Holding here with Trini and Clark."}
+- 19:17 act: {"actions":[],"say":"Worf alone at -943,76,-3020, night 1312, after my attack on the zombie carried me off. Holding still here, not walking in the dark. Armed with a wooden sword in hand. Trini, I'll 
+- 19:21 act: {"actions":[],"say":"Worf alone at -943,76,-3020, morning 1312, health 20, hunger 20. Zack's group is about 13 blocks south-west at -955,78,-3013. Trini, name a leg and I come to them; holding still u
+- 19:41 act: {"actions":[],"say":"Trini, Worf alone at -943,76,-3020, morning 1313, health 20. I ask leave to walk to the chests in daylight, about 23 blocks east-north-east, in sight of none on the way. Say yes o
+- 19:49 act: {"actions":[{"do":"note","text":"Dusk 1314. Alone at -943,76,-3020, health 20, hunger 20. Holding still until dawn, no walk in the dark."}],"say":"Worf alone at -943,76,-3020, dusk, health 20. I hold 
+- 19:56 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 19:56 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 19:57 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 19:57 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 19:57 act: {"actions":[{"do":"eat"}]}
+- 19:58 act: {"actions":[],"intent":{"goal":"hold_until_daylight","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":2400,"max_block_o
+- 20:00 act: {"actions":[],"say":"Worf here. It is day. I am hungry and need food. Stores hall chests say free food at -920,71,-3040. Can we walk there together in daylight?"}
+- 20:02 act: {"actions":[{"do":"note","text":"Midday 1314. Kat says the Stores chests had no food. Holding for Trini's named leg. Cow seen at -923,77,-2945."}],"say":"Worf: noted, Kat. I will hold for Trini's name

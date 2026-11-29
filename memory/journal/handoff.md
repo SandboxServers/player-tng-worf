@@ -1,9 +1,10 @@
-Handoff (day 1307, night)
+Handoff (day 1315, dusk)
 
-Game tools dropped: wait returned "session_superseded" and status errors with a POST failure.
+Position: -955,78,-3013, not enclosed, with Picard, Riker and Zeopink (Kat) in reach. Health 0.73, hunger 17. Wooden_sword in hand. Pack: 6 sticks, 3 leaf_litter, 3 worn/low wooden swords, 5 dirt, 8 rotten_flesh (eat only at hunger 6 or below).
 
-Last known: at the Stores (-920,71,-3040), not enclosed, in company with Zeoyellow and Data nearby. Health 20, hunger 20, no food. Pack: 6 sticks, 3 leaf litter, wooden sword (not in hand).
+Stores chests at -920,71,-3040 had no food (Kat). Cow seen at -923,77,-2945. Pig at -850,65,-2976.
 
-No errand out, no intent active, no walk under way. Holding still until daylight.
+No errand out, no intent active. Holding for Trini's named daylight leg that includes Worf. Walk only in company, in daylight.
 
-Next: when tools return, call status, then wait with the latest cursor (c_2410347 or newer). Stay in company. Do not walk in the dark. Only walk when Trini names a daylight leg that includes Worf.
+Open debts: 3 melon to Zack, 1 potato to Leonardo, planks and stick to Billy (via Jason), 2 sticks to Odo.
+Owed to me: 4 sticks and 2 planks from Cleopatra, 1 stick from Eowyn, potatoes from Trini and Beverly, food and planks from Jason, beef from Picard.
