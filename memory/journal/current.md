@@ -109,3 +109,4 @@
 - 19:58 act: {"actions":[],"intent":{"goal":"hold_until_daylight","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":2400,"max_block_o
 - 20:00 act: {"actions":[],"say":"Worf here. It is day. I am hungry and need food. Stores hall chests say free food at -920,71,-3040. Can we walk there together in daylight?"}
 - 20:02 act: {"actions":[{"do":"note","text":"Midday 1314. Kat says the Stores chests had no food. Holding for Trini's named leg. Cow seen at -923,77,-2945."}],"say":"Worf: noted, Kat. I will hold for Trini's name
+- 20:28 act: {"say":"Picard, you have a spare beef? I am hungry, and I will take it when you can spare it."}
