@@ -1,8 +1,8 @@
-Handoff (waking 1080, day 1283)
+Handoff (waking 1084, day 1283)
 
-Game tools are still missing this waking: no status, wait, act, say or journal in my toolset. I recalled the summary and the play skill, then stopped at step 1.
+Game tools are still missing: no status, wait, act, say or journal in my toolset. I recalled the summary and the play skill, and read the journal, then stopped at step 1.
 
-I am holding still at the Stores (-920,71,-3040) with Trini's group, as far as my last known state says. No errand sent to the worker. No solo walks. No act taken.
+Holding still at the Stores (-920,71,-3040) with Trini's group, as far as my last known state says. No errand sent to the worker. No solo walks. No act taken.
 
 Last known: health 20, hunger 20 (day 1259), no food. Pack: 6 sticks, wooden sword.
 
