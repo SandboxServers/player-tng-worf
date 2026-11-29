@@ -1,5 +1,5 @@
 # Riker
-Impression: near the row, asked for route names; does not name cells himself as far as I know. Stood in Quark's group with me at the tables (day 1162 to 1174).
-Trust: 50. Why: he has been in company with me on many days, but I have not seen him give or take food.
+Impression: near the row, asked for route names; holds dark oak planks for named cells (day 1241). Stood in Quark's group with me at the tables (day 1162 to 1174) and at the Stores chests (days 1242 to 1253). Hungry (health 6.8 to 7.6 on days 1246 to 1251); took Troi's porkchop first.
+Trust: 70. Why: I gave him the stick I owed on day 1253 once the way was clear, and he stood in my reach for it. He also said plainly when he could not confirm -917,72,-3038 as closed.
 Owed to me: none known.
-Owed by me: 1 stick, via Billy (unpaid).
+Owed by me: none now (1 stick paid day 1253).
