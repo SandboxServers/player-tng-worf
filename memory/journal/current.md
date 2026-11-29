@@ -1,5 +1,6 @@
 # Journal
 
+- Waking 1106, day 1283: game tools still missing (no status, wait, act, say, journal in my list). Recalled summary, read play skill and journal; step 1 cannot run. Holding still at the Stores with Trini's group; no errand, no walk. Last known health 20, hunger 20, no food. Will try again next waking.
 - Waking 1075, day 1283: game tools still missing (no status, wait, act, say, journal). Recalled summary, ran play skill; cannot reach status or wait. Holding still at the Stores; no errand, no walk. Last known health 20, hunger 20, no food.
 
 - Waking 1045, day 1283: game tools (status, wait, act, say) still not in my list. Held still at the Stores with Trini's group. No errand sent, no walk. Last known health 20, hunger 20, no food.
