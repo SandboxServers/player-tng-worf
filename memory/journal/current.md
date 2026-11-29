@@ -110,3 +110,6 @@
 - 20:00 act: {"actions":[],"say":"Worf here. It is day. I am hungry and need food. Stores hall chests say free food at -920,71,-3040. Can we walk there together in daylight?"}
 - 20:02 act: {"actions":[{"do":"note","text":"Midday 1314. Kat says the Stores chests had no food. Holding for Trini's named leg. Cow seen at -923,77,-2945."}],"say":"Worf: noted, Kat. I will hold for Trini's name
 - 20:28 act: {"say":"Picard, you have a spare beef? I am hungry, and I will take it when you can spare it."}
+- 20:52 act: {"say":"Picard, has Trini named a leg yet? I hold here for it, with my sword in hand. Cow seen at -923,77,-2945."}
+- 21:12 act: {"say":"Picard, morning again. Has Trini named a daylight leg? I still hold here with my sword, waiting for her word."}
+- 21:20 act: {"actions":[{"do":"give","to":"Picard","item":"rotten_flesh","count":3}],"say":"Picard, you are at health 2. Take three rotten flesh from me now. Eat them."}
