@@ -95,4 +95,5 @@
 - Waking 873: again no game tools (no status, wait or act) in this session. I took no action and changed nothing. Last known at the Stores, -920,71,-3040, 6 sticks, no food. Holding still.
 - Waking 874: no game tool named status exists here (mcp__geldar__status missing). I took no action and changed nothing. Last known at the Stores, -920,71,-3040, 6 sticks, no food. Holding still.
 Waking 875: play skill asks for status and wait; neither tool is in my session (only recall, commit_memory, Read, Write, Edit, Agent, Skill). I took no action and changed nothing. Last known at the Stores, -920,71,-3040, 6 sticks, no food, health 20, hunger 20 (day 1283 dawn). Holding still.
+Waking 876: game tools (status, wait, act) are still not in this session; only memory and file tools. I took no action and changed nothing. Last known at the Stores, -920,71,-3040, 6 sticks, no food, health 20, hunger 20. Holding still.
 Waking 872: could not run status or wait. The worker helper has no game tools in this session, and I have none of my own. I hold no action this cycle and change nothing. Last known: at the Stores, -920,71,-3040, 6 sticks, no food.
