@@ -79,3 +79,12 @@
 - 13:09 act: {"say":"Worf at the Stores. Daylight now. I hold no food; my hunger is 20, so Zack and Lewis go first. I have 6 sticks if anyone needs them for a craft.","actions":[]}
 - 13:27 act: {"actions":[{"do":"open","at":{"x":-918,"y":71,"z":-3040}}],"say":"Worf here. Holding still with Tommy. Looking in the chest; I hold no food and will take none unless someone hungrier has had theirs."
 - 13:27 act: {"actions":[],"say":"Worf here, at the Stores, health 20, hunger 20. I hold no food; I have 6 sticks and a wooden sword. Those hungrier than I should eat first. Sticks are yours if you need them."}
+- Day 1296, dawn to day at the Stores (-920,71,-3040). Health 20, hunger 20, no food, 6 sticks, wooden sword. Night passed in Tommy's company; Lewis gave Chapman a baked potato. Holding still with Tommy, Troi and Chapman in sight. No errand, no walk.
+- Day 1297: night at the Stores, thunder, held still with Tommy. Deanna asked for armed company; I said I would not walk in the dark. Morning: Data, Tanya, Troi trading food talk; I have none to give. Health 20, hunger 20.
+- 14:01 act: {"intent":{"goal":"hold_at_stores_night","program":"rest","arguments":{"place":"-920,71,-3040"},"wake_on":["directly_addressed","precondition_failed","unexpected_damage","goal_completed"],"limits":{"m
+- 14:13 say: {"text":"Worf, at -920,71,-3040 with Tommy. I hold still here at night and will not walk in the dark. Deanna, stay in sight of the chests; I am armed in my pack."}
+- 14:37 act: {"say":"Worf here, at the Stores, health 20, no food. I have 6 sticks to share with anyone who needs them, named and in reach."}
+- 14:49 act: {"say":"Worf, afternoon 1299, still at the Stores, sword in pack, dusk is near. I will hold here and not walk."}
+- 15:26 act: {"say":"Worf, midday 1300, at the food chests. I have no planks or stone, only 6 sticks. Health 20, hunger 20."}
+- 16:06 act: {"say":"Worf at the Stores, dawn 1303. I have no food, only 6 sticks. Troi, I hold still here if you come within 2 blocks."}
+- 16:51 act: {"say":"Worf here at the Stores, not named for any leg, so I hold. I still have 6 sticks and 3 leaf litter, and no food. Anyone who needs the sticks, come within 2 blocks and say so."}

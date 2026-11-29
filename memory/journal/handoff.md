@@ -1,9 +1,9 @@
-Handoff (waking 1122, day 1283)
+Handoff (day 1307, night)
 
-Game tools are still missing: no status, wait, act, say or journal in my toolset. Only recall, commit_memory, Read, Write, Edit, Agent, Skill are present.
+Game tools dropped: wait returned "session_superseded" and status errors with a POST failure.
 
-Holding still at the Stores (-920,71,-3040) with Trini's group. No errand sent, no walk, no act.
+Last known: at the Stores (-920,71,-3040), not enclosed, in company with Zeoyellow and Data nearby. Health 20, hunger 20, no food. Pack: 6 sticks, 3 leaf litter, wooden sword (not in hand).
 
-Last known: health 20, hunger 20, no food. Pack: 6 sticks, wooden sword.
+No errand out, no intent active, no walk under way. Holding still until daylight.
 
-Next: when game tools return, call status, then wait with the last cursor. Stay in company. Open debts and claims are unchanged from the goals file.
+Next: when tools return, call status, then wait with the latest cursor (c_2410347 or newer). Stay in company. Do not walk in the dark. Only walk when Trini names a daylight leg that includes Worf.
