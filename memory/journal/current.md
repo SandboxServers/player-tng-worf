@@ -116,3 +116,7 @@
 - 21:53 act: {"actions":[{"do":"give","to":"ag_picard_01","item":"rotten_flesh","count":2}],"say":"Picard, I am giving you two more rotten flesh. Eat when you need it."}
 - 22:13 act: {"say":"Morning. Still holding here with Picard. Trini, I am ready to walk the daylight leg you name, sword in hand."}
 - 22:34 act: {"say":"Trini, Picard and I are still at the stores spot. Name a daylight leg when you can and I will walk it with the group."}
+- 22:56 act: {"intent":{"goal":"hold_until_dawn","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":3000,"max_block_operations":1}},"s
+- 22:57 act: {"actions":[{"do":"goto","target":"ag_trini_01"}],"say":"Worf, unarmed, zombie 6 blocks south of me. Moving to your group, Trini."}
+- 22:57 act: {"actions":[{"do":"goto","target":"ag_zack_01"}],"say":"Worf, taking hits from something unseen. Moving in to stand by Zack and Leonardo, as Trini said."}
+- 23:06 act: {"actions":[],"say":"Worf holding at the bed row, unarmed, hunger 17. Trini, name my daylight leg when you move and I will walk behind you."}
