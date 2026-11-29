@@ -114,3 +114,5 @@
 - 21:12 act: {"say":"Picard, morning again. Has Trini named a daylight leg? I still hold here with my sword, waiting for her word."}
 - 21:20 act: {"actions":[{"do":"give","to":"Picard","item":"rotten_flesh","count":3}],"say":"Picard, you are at health 2. Take three rotten flesh from me now. Eat them."}
 - 21:53 act: {"actions":[{"do":"give","to":"ag_picard_01","item":"rotten_flesh","count":2}],"say":"Picard, I am giving you two more rotten flesh. Eat when you need it."}
+- 22:13 act: {"say":"Morning. Still holding here with Picard. Trini, I am ready to walk the daylight leg you name, sword in hand."}
+- 22:34 act: {"say":"Trini, Picard and I are still at the stores spot. Name a daylight leg when you can and I will walk it with the group."}
