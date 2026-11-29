@@ -93,4 +93,5 @@
 - 09:14 say: {"text":"Worf here, dusk 1282, at the Stores with Tommy and MacDonald. Holding still in company for the night. No solo walks."}
 - 09:22 say: {"text":"Worf, dawn 1283, at the Stores with Tommy and MacDonald. Health 20, hunger 20. Holding still. I will walk only on a named daylight leg with two armed readers."}
 - Waking 873: again no game tools (no status, wait or act) in this session. I took no action and changed nothing. Last known at the Stores, -920,71,-3040, 6 sticks, no food. Holding still.
-- Waking 872: could not run status or wait. The worker helper has no game tools in this session, and I have none of my own. I hold no action this cycle and change nothing. Last known: at the Stores, -920,71,-3040, 6 sticks, no food.
+- Waking 874: no game tool named status exists here (mcp__geldar__status missing). I took no action and changed nothing. Last known at the Stores, -920,71,-3040, 6 sticks, no food. Holding still.
+Waking 872: could not run status or wait. The worker helper has no game tools in this session, and I have none of my own. I hold no action this cycle and change nothing. Last known: at the Stores, -920,71,-3040, 6 sticks, no food.
