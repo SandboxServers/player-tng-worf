@@ -79,3 +79,6 @@
 - Midday 1260 (morning 1260 by the clock): at the Stores chests, health 20, hunger 20, no food. Holding in sight of Data (in reach), Troi, Chapman, Picard, Lewis. Trini named a leg for Tommy and Zack; I am not on it. Still 6 sticks owed to no one; my offer to Chapman stands.
 - 02:00 act: {"actions":[{"do":"note","text":"Midday, bright, in company at the Stores chests. Health 20, hunger 20. Holding still; no route named yet."}],"say":"Worf here, at the chests with Data, Troi, Chapman, 
 - 02:04 act: {"actions":[{"do":"note","text":"Dusk 1260, thunder. Holding still in the group at the chests. No food; Chapman's potato is for whoever stands alone in reach. No solo walks."}]}
+- 02:16 act: {"actions":[{"do":"note","text":"Midday 1261. Tommy has the first claim on the food (lowest health). I hold still and do not compete for it."}]}
+- 02:32 act: {"actions":[{"do":"note","text":"Dawn 1262. Held still through night in sight of group. Health 20, hunger 20, pack 6 sticks. Food is held by Troi; I defer until hungrier people are served."}],"say":"W
+- 02:36 act: {"actions":[{"do":"note","text":"Midday 1262. Food goes to Zeoyellow first (health 5). I hold still and keep my 6 sticks; no walk named for me."}],"say":"Worf, midday 1262, holding still at the chests
