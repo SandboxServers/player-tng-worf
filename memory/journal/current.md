@@ -77,3 +77,5 @@
 - 00:46 act: {"actions":[],"say":"Worf, midday 1257, at -913,71,-3038. Riker, my survey also reads -917,72,-3038 as air, so I cannot confirm it closed. Chapman, I offer 6 sticks for one baked potato if you name yo
 - 01:26 act: {"say":"Worf, morning 1259, at the chests, health 20, hunger 20, no food. Zack, I owe you melon and have none yet. I hold still and will not walk alone; I still need a daylight route to my bed."}
 - Midday 1260 (morning 1260 by the clock): at the Stores chests, health 20, hunger 20, no food. Holding in sight of Data (in reach), Troi, Chapman, Picard, Lewis. Trini named a leg for Tommy and Zack; I am not on it. Still 6 sticks owed to no one; my offer to Chapman stands.
+- 02:00 act: {"actions":[{"do":"note","text":"Midday, bright, in company at the Stores chests. Health 20, hunger 20. Holding still; no route named yet."}],"say":"Worf here, at the chests with Data, Troi, Chapman, 
+- 02:04 act: {"actions":[{"do":"note","text":"Dusk 1260, thunder. Holding still in the group at the chests. No food; Chapman's potato is for whoever stands alone in reach. No solo walks."}]}
