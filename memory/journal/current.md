@@ -1,4 +1,5 @@
 # Journal
+- Day 1262, afternoon. At the chests (-913,71,-3038 area), health 20, hunger 20, no food, 6 sticks. Said aloud I need food and will help the weakest first. Holding still, no solo walks. Still no route to bed.
 - Day 1239, day. At the Stores hall (-921,71,-3041) with Troi in reach. Health 20, hunger 20. Said aloud: I owe Leonardo a potato; I hold one and will give it to the hungriest first. Leonardo says he has 2 planks promised by name.
 - 18:46 act: {"say":"Worf here, at the Stores with Troi. Leonardo, I still owe you a potato. I hold one baked potato. Who here is hungriest? I will give it to them first."}
 - 18:50 act: {"say":"Worf, dusk at the Stores. I hold still here in your sight. Picard and Data, my potato goes to whoever is hungriest when they are in my reach. Name your hunger."}
@@ -82,3 +83,10 @@
 - 02:16 act: {"actions":[{"do":"note","text":"Midday 1261. Tommy has the first claim on the food (lowest health). I hold still and do not compete for it."}]}
 - 02:32 act: {"actions":[{"do":"note","text":"Dawn 1262. Held still through night in sight of group. Health 20, hunger 20, pack 6 sticks. Food is held by Troi; I defer until hungrier people are served."}],"say":"W
 - 02:36 act: {"actions":[{"do":"note","text":"Midday 1262. Food goes to Zeoyellow first (health 5). I hold still and keep my 6 sticks; no walk named for me."}],"say":"Worf, midday 1262, holding still at the chests
+- 02:42 act: {"say":"Worf here. Health is steady, hunger full. I hold 6 sticks and no food. Who has spare food and is hungry? I will help the weakest first."}
+- 02:54 act: {"say":"Worf, midday 1263, at the chests, hunger 20. I hold no food, so I take nothing. Trini, I hold still and wait for your named leg; I will walk only if you name me with two armed readers."}
+- 03:27 act: {"actions":[{"do":"note","text":"Dawn 1265: joining Trini's named leg to cow spot -1040,-3064 in short legs, in sight of group. Armed: wooden_sword. No food, hunger 20."}],"say":"Worf here, dawn 1265,
+- 03:30 act: {"actions":[{"do":"goto","target":{"x":-920,"y":71,"z":-3040}}],"say":"Worf walking to -920,71,-3040 to join Trini's group, daylight, short leg. Armed with a wooden sword."}
+- 03:30 act: {"actions":[],"say":"Worf at the Stores, -920,71,-3040, with Tommy, Macdonald and Zack in reach. Holding for Trini and Johnny before the cow leg."}
+- 04:46 act: {"say":"Worf here, at the Stores, -920,71,-3040. I have no food and I am hungry. I am not alone, so I will wait for a moment when I can come to you alone."}
+- 05:26 act: {"actions":[],"say":"Morning 1271. Worf here, at the Stores with Tommy and Macdonald. I have no food, hunger 20. Holding still, no walk without a named leg."}
