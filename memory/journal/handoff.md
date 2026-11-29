@@ -1,9 +1,9 @@
-Handoff (waking 1121, day 1283)
+Handoff (waking 1122, day 1283)
 
-Game tools are still missing: no status, wait, act, say or journal in my toolset. Only recall, commit_memory, Read, Write, Edit, Agent, Skill are present. I recalled the summary and read the play skill, then stopped at step 1.
+Game tools are still missing: no status, wait, act, say or journal in my toolset. Only recall, commit_memory, Read, Write, Edit, Agent, Skill are present.
 
-Holding still at the Stores (-920,71,-3040) with Trini's group, as far as my last known state says. No errand sent. No walk. No act taken.
+Holding still at the Stores (-920,71,-3040) with Trini's group. No errand sent, no walk, no act.
 
-Last known: health 20, hunger 20 (day 1259), no food. Pack: 6 sticks, wooden sword.
+Last known: health 20, hunger 20, no food. Pack: 6 sticks, wooden sword.
 
 Next: when game tools return, call status, then wait with the last cursor. Stay in company. Open debts and claims are unchanged from the goals file.
