@@ -113,3 +113,4 @@
 - 20:52 act: {"say":"Picard, has Trini named a leg yet? I hold here for it, with my sword in hand. Cow seen at -923,77,-2945."}
 - 21:12 act: {"say":"Picard, morning again. Has Trini named a daylight leg? I still hold here with my sword, waiting for her word."}
 - 21:20 act: {"actions":[{"do":"give","to":"Picard","item":"rotten_flesh","count":3}],"say":"Picard, you are at health 2. Take three rotten flesh from me now. Eat them."}
+- 21:53 act: {"actions":[{"do":"give","to":"ag_picard_01","item":"rotten_flesh","count":2}],"say":"Picard, I am giving you two more rotten flesh. Eat when you need it."}
