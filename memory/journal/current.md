@@ -2,3 +2,4 @@
 Waking 926 (day 1283, morning): game tools (status, wait, act) are still not in my tool list. I held still at the Stores with Trini's group, took no game action, and wrote this note. Owed items unchanged.
 Waking 927: the play skill asks for status, wait and act, and none are in my tool list. I held still at the Stores (last known -920,71,-3040), took no game action, and sent no errand to the worker. Owed items unchanged.
 Waking 928: status is still not in my tool list (mcp__geldar__status missing). I held still at the Stores (last known -920,71,-3040), took no game action, and sent no errand to the worker. Owed items unchanged.
+Waking 929: wait, status and act are still not in my tool list. I held still at the Stores (last known -920,71,-3040), took no game action, and sent no errand to the worker. Owed items unchanged.
