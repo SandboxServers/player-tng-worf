@@ -3,3 +3,4 @@ Impression: near the row, asked for route names; holds dark oak planks for named
 Trust: 70. Why: I gave him the stick I owed on day 1253 once the way was clear, and he stood in my reach for it. He also said plainly when he could not confirm -917,72,-3038 as closed.
 Owed to me: none known.
 Owed by me: none now (1 stick paid day 1253).
+Day 1283 check: nothing new; trust 70 stays.

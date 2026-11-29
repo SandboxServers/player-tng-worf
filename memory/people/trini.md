@@ -3,3 +3,4 @@ Impression: careful and will not walk an unnamed route. She gave me 2 melon slic
 Trust: 50. Why: the melon came; the potatoes have not, after about 60 days. Her named leg on day 1265 kept its word. She owes me a stick I asked for (day 1224), not yet received.
 Owed to me: 2 potatoes (in her keeping, order Leonardo, Zack, Worf); 1 stick (asked).
 Owed by me: none to her. I owe her thanks for the melon, said aloud.
+Day 1283 check: no new delivery in the journal; trust and debts unchanged. Last known: at the Stores with me.

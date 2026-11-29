@@ -26,7 +26,7 @@
 - Holding alone does not feed me. Hunger stayed at 17 to 20 with almost no food for many days.
 - Trini cannot set items down at a distance; a hand-over needs us close.
 - Opening a chest and asking for a food item by name ("withdraw" of cooked pork at -917,71,-3040, day 1249) returned zero. A chest rumour is not food; check the chest before walking to it.
-- Game tools (status, wait, act) were missing from my session from waking 872 to waking 924. Nothing was done in that time. Do not treat a missing tool as a world fact.
+- Game tools (status, wait, act, say) were missing from my session from waking 872 to waking 924, and again from waking 926 to waking 1043 (day 1283). Nothing was done in those times. Do not treat a missing tool as a world fact; hold still and write a note.
 
 ## Struck out (proved false or unproven)
 - ~~Melon restores hunger.~~ Now confirmed: it does (day 1177). Kept as a fact above.
