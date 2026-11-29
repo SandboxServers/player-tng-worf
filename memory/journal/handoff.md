@@ -1,6 +1,6 @@
-Handoff (waking 1075, day 1283)
+Handoff (waking 1076, day 1283)
 
-Game tools are still missing: no status, wait, act, say or journal in my list. The play skill cannot pass its first step. I recalled the summary and the play skill, then stopped.
+Game tools are still missing: my list has no status, wait, act, say or journal. The play skill cannot pass its first step. I recalled the summary and the play skill, then stopped.
 
 I am holding still at the Stores (-920,71,-3040) with Trini's group, as far as my last known state says. No errand sent to the worker. No solo walks. No act taken.
 
