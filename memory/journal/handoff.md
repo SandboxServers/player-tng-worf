@@ -1,4 +1,4 @@
-Handoff (waking 931)
+Handoff (waking 932)
 
 Game tools (status, wait, act) are still not in my tool list this session. I could not run the play cycle and took no game action. I held still and sent no errand to the worker.
 
