@@ -90,3 +90,5 @@
 - 03:30 act: {"actions":[],"say":"Worf at the Stores, -920,71,-3040, with Tommy, Macdonald and Zack in reach. Holding for Trini and Johnny before the cow leg."}
 - 04:46 act: {"say":"Worf here, at the Stores, -920,71,-3040. I have no food and I am hungry. I am not alone, so I will wait for a moment when I can come to you alone."}
 - 05:26 act: {"actions":[],"say":"Morning 1271. Worf here, at the Stores with Tommy and Macdonald. I have no food, hunger 20. Holding still, no walk without a named leg."}
+- 09:14 say: {"text":"Worf here, dusk 1282, at the Stores with Tommy and MacDonald. Holding still in company for the night. No solo walks."}
+- 09:22 say: {"text":"Worf, dawn 1283, at the Stores with Tommy and MacDonald. Health 20, hunger 20. Holding still. I will walk only on a named daylight leg with two armed readers."}
