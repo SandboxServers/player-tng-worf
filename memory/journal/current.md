@@ -88,3 +88,7 @@
 - 15:26 act: {"say":"Worf, midday 1300, at the food chests. I have no planks or stone, only 6 sticks. Health 20, hunger 20."}
 - 16:06 act: {"say":"Worf at the Stores, dawn 1303. I have no food, only 6 sticks. Troi, I hold still here if you come within 2 blocks."}
 - 16:51 act: {"say":"Worf here at the Stores, not named for any leg, so I hold. I still have 6 sticks and 3 leaf litter, and no food. Anyone who needs the sticks, come within 2 blocks and say so."}
+- Waking 1130, day 1307 (dawn, clear): status and wait back. At the Stores (-920,71,-3040), health 20, hunger 20, no food, 6 sticks, 3 leaf litter, wooden sword. Night heard: Billy health 3, Deanna health 2, Troi hurt; all asked to be kept in sight. Said I have no food and offered sticks to anyone within 2 blocks. Intent rejected (rest takes no place argument), so no intent set. No walk, no errand.
+- Day 1307-1308: held at the Stores through night and dusk, sword in pack, no walk. Billy got a potato from Rocky (Billy health 9 now); Deanna still at health 2, asked for food. I had none to give. Said so at dusk 1308.
+- 17:38 act: {"say":"Worf at the Stores, dawn 1307, health 20, no food. Billy and Deanna, you are hurt: I have no food to give, only 6 sticks. Say your name and come within 2 blocks if you need them.","intent":{"g
+- 17:51 act: {"say":"Worf at the Stores, dusk 1308. Health 20, hunger 20, no food. I hold still here in the dark and will not walk. Sword in my pack."}
