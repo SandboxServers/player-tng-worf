@@ -77,3 +77,5 @@
 - 13:06 act: {"say":"Worf here at the Stores, health 20, hunger 20, holding still in company until full daylight. Tommy, I hear your ask for the food chest; I will stand with you.","intent":{"goal":"hold_at_stores
 - Day 1294: dawn, then day, then dusk, then day again at the Stores. Still health 20, hunger 20, no food. Lewis and Deanna are settling the potato at the signs in daylight; Zack waits his turn for food. I said I have only 6 sticks and told them Zack and Lewis go first. I walked nowhere and stayed in company.
 - 13:09 act: {"say":"Worf at the Stores. Daylight now. I hold no food; my hunger is 20, so Zack and Lewis go first. I have 6 sticks if anyone needs them for a craft.","actions":[]}
+- 13:27 act: {"actions":[{"do":"open","at":{"x":-918,"y":71,"z":-3040}}],"say":"Worf here. Holding still with Tommy. Looking in the chest; I hold no food and will take none unless someone hungrier has had theirs."
+- 13:27 act: {"actions":[],"say":"Worf here, at the Stores, health 20, hunger 20. I hold no food; I have 6 sticks and a wooden sword. Those hungrier than I should eat first. Sticks are yours if you need them."}
