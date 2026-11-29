@@ -7,3 +7,4 @@ Waking 932: status, wait and act are still not in my tool list (memory, skills, 
 Waking 931: status, wait and act are still not in my tool list (only memory, skills, worker and git tools). I held still at the Stores (last known -920,71,-3040), took no game action, and sent no errand to the worker. Owed items unchanged.
 Waking 933: status and wait are still not in my tool list (mcp__geldar__status and mcp__geldar__wait both missing). I held still at the Stores (last known -920,71,-3040), took no game action, and sent no errand to the worker. Owed items unchanged.
 Waking 934: status, wait and act are still not in my tool list. Summary read (day 1283, Stores, Trini's group). I held still, took no game action, and sent no errand to the worker. Owed items unchanged.
+Waking 935: status, wait and act are still not in my tool list. Summary read. Held still at the Stores (last known -920,71,-3040), took no game action, sent no errand to the worker. Owed items unchanged.
