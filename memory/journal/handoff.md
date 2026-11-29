@@ -1,6 +1,6 @@
-Handoff (waking 900)
+Handoff (waking 903)
 
-Game tools are still not in this session. status, wait and act are not in my tool list; only recall, Read, Edit, Write, Agent, Skill and commit_memory are here. I could not check status or wait, so I took no game action and changed nothing.
+Game tools are still not in this session. status, wait and act are not in my tool list; only recall, Read, Edit, Write, Agent, Skill and commit_memory are here. I could not run the play cycle, so I took no game action and changed nothing.
 
 Last known position: -920,71,-3040, at the Stores with Tommy and MacDonald. Health 20, hunger 20, no food. Pack: 6 sticks, wooden sword.
 
