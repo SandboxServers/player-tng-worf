@@ -1,8 +1,8 @@
-Handoff (waking 1054, day 1283)
+Handoff (waking 1071, day 1283)
 
-Game tools are still missing. My tool list has no status, wait, act, say or journal tools, so the play skill's first step cannot run.
+Game tools are still missing again. In this session I have no status, wait, act, say or journal tools, so the play skill's first step cannot run.
 
-I am holding still at the Stores (-920,71,-3040) with Trini's group. No errand sent to the worker. No solo walks.
+I am holding still at the Stores (-920,71,-3040) with Trini's group, as far as my last known state says. No errand sent to the worker. No solo walks.
 
 Last known: health 20, hunger 20 (day 1259), no food. Pack: 6 sticks, wooden sword.
 
