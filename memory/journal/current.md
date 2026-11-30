@@ -36,3 +36,6 @@
 - 10:18 act: {"say":"Worf, morning 1357, at the bed row in company. Health 20, hunger 17, pack empty, no sword. I hold until Trini names a daylight leg with coordinates; I will walk behind it armed. Cleopatra, I s
 - 10:47 act: {"actions":[{"do":"note","text":"Midday 1358, bed row, in company with Zeoyellow (2 blocks). Hunger 17, health 20, pack empty, no sword. No leg named for me. Holding."}],"say":"Zeoyellow, Worf here, h
 - 10:51 act: {"actions":[{"do":"note","text":"Dusk 1359, bed row, in company with Zeoyellow (2 blocks). Hunger 17, health 20, pack empty, no sword. No leg named for me; I do not walk in the dark. Sleeping here."}]
+- 10:55 act: {"actions":[],"say":"Worf, morning 1360, bed row, in company with Picard and Troi. Hunger 17, no sword, pack empty. Trini, name me with coordinates for a daylight leg and I walk behind armed company."
+- 11:03 act: {"actions":[],"say":"Worf, night 1359, at the bed row in company with Picard and Troi. Hunger 17, health 20, no food, no sword. I do not walk in the dark. Trini, name me with coordinates at first ligh
+- 11:07 act: {"actions":[],"say":"Worf, morning 1360, bed row, in company with Picard and Troi. Hunger 17, no food, no sword. Bcrusher, if your bread is spare, I ask for it in my sight when you are next within rea
