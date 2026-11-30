@@ -42,3 +42,6 @@
 - 11:16 act: {"say":"Worf: I am named on Trini's leg. Following in sight, unarmed, at the back of the group. Trini, please hand me a stick or spare sword if one is near.","intent":{"goal":"follow_trini_leg","progr
 - 11:16 act: {"say":"Worf: my follow failed. I hold at the row with the group until Trini's leg starts. Bcrusher, if you can spare bread, I am hungry (17) and have nothing."}
 - 11:20 act: {"say":"Worf: named on Trini's leg to -975,73,-3030. Following in sight, unarmed, at the back.","intent":{"goal":"follow_trini_leg2","program":"follow","arguments":{"target":"ag_trini_01"},"wake_on":[
+- 11:34 act: {"actions":[{"do":"goto","target":"ag_bcrusher_01"}],"say":"Worf, morning 1361, at the bed row in company. Hunger 17, health 20, pack empty, no sword. Bcrusher, if your bread is spare, I ask for it in
+- 11:34 act: {"actions":[{"do":"note","text":"Morning 1361, bed row, in reach of Bcrusher (holding bread) and Picard. Hunger 17, pack empty. Asking Bcrusher for bread by name."}],"say":"Bcrusher, Worf here, in you
+- 11:38 act: {"actions":[],"say":"Chapman, Worf here at the bed row, two blocks from Picard. I am hungry at 17 with nothing in my pack. If you can spare one bread, I will stand still where you can see me. Bcrusher
