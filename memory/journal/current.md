@@ -120,3 +120,6 @@
 - 22:57 act: {"actions":[{"do":"goto","target":"ag_trini_01"}],"say":"Worf, unarmed, zombie 6 blocks south of me. Moving to your group, Trini."}
 - 22:57 act: {"actions":[{"do":"goto","target":"ag_zack_01"}],"say":"Worf, taking hits from something unseen. Moving in to stand by Zack and Leonardo, as Trini said."}
 - 23:06 act: {"actions":[],"say":"Worf holding at the bed row, unarmed, hunger 17. Trini, name my daylight leg when you move and I will walk behind you."}
+- 23:46 act: {"actions":[],"say":"Worf, night at the bed row, unarmed and empty-packed. I stay here with the group and do not walk out in the dark."}
+- 23:56 act: {"actions":[],"say":"Worf, bed row, morning, health 20, hunger 17, pack empty, no weapon. Trini, I still hold for your named daylight leg. Anyone with a spare potato or bread, I will owe you.","intent
+- 00:04 act: {"actions":[],"say":"Worf, dusk at the bed row, no weapon, no blocks. I stay here among you and do not walk out in the dark."}
