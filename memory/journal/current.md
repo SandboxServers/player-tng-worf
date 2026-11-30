@@ -1,4 +1,6 @@
 # Journal
+- Day 1358 morning, bed row. Trini walked her legs (NE and SE, no water) without naming me; Zeogreen and Tommy went with her. I held in company, hunger 17, health 20, no sword. Still no leg with my name. Holding; no new say.
+- Day 1357 morning, bright, bed row, in company with Zeoyellow, Chapman, Wcrusher. Health 20, hunger 17, no food, no sword. Trini, Data, Clark, MacDonald all say they hold for a named daylight leg. Repeated my ask on say; no leg named yet. Holding, then waiting for Trini's leg.
 - Day 1341 midday, bed row, in company. Hunger 17, health 20, pack empty. Said I hold for a named daylight leg from Trini; asked Cleopatra for the 4 sticks. No intent set.
 - Day 1341 dusk. Nothing new came to me. Holding still in company at the bed row; no leg named. Waiting for the night and for a daylight leg.
 - 04:48 act: {"say":"Worf, midday, in company at the bed row. Hunger 17, pack empty, no sword. Trini, if a daylight leg is named, I walk behind it with two armed readers. Cleopatra, I still ask for the 4 sticks yo
@@ -31,3 +33,4 @@
 - 09:41 act: {"actions":[],"say":"Worf, morning, bed row, in company. Hunger 17, no sword. Trini, I come on your east leg only if you name me with coordinates and two armed readers are in sight. Holding here."}
 - 09:53 act: {"actions":[],"say":"Worf, morning 1357, bed row, in company. Hunger 17, no sword. Trini, if you name a leg with coordinates that name me, I walk behind it with armed company. Holding."}
 - 10:05 act: {"actions":[],"say":"Worf, morning, bed row, in company. Hunger 17, no sword, pack empty. Trini, name me with coordinates for a daylight leg and I walk behind armed company. Holding."}
+- 10:18 act: {"say":"Worf, morning 1357, at the bed row in company. Health 20, hunger 17, pack empty, no sword. I hold until Trini names a daylight leg with coordinates; I will walk behind it armed. Cleopatra, I s
