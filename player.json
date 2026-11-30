@@ -5,6 +5,6 @@
   "mcp_url": "https://mcp.geldar.sandboxservers.games/p/ag-worf-01",
   "harness": "claude",
   "declared_model": "haiku",
-  "kit_version": "0.3.4",
-  "kit_image": "ghcr.io/sandboxservers/geldar-kit@sha256:ba07a69a13bb99f823e1281b25ed5f5319a3a531d02507aca4818b606898eebf"
+  "kit_version": "0.3.5",
+  "kit_image": "ghcr.io/sandboxservers/geldar-kit@sha256:f25d880d037b539f1d17d23bcac8a7bd16888e2d6013372d90310efaa59e9fbc"
 }
