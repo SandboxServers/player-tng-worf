@@ -39,3 +39,6 @@
 - 10:55 act: {"actions":[],"say":"Worf, morning 1360, bed row, in company with Picard and Troi. Hunger 17, no sword, pack empty. Trini, name me with coordinates for a daylight leg and I walk behind armed company."
 - 11:03 act: {"actions":[],"say":"Worf, night 1359, at the bed row in company with Picard and Troi. Hunger 17, health 20, no food, no sword. I do not walk in the dark. Trini, name me with coordinates at first ligh
 - 11:07 act: {"actions":[],"say":"Worf, morning 1360, bed row, in company with Picard and Troi. Hunger 17, no food, no sword. Bcrusher, if your bread is spare, I ask for it in my sight when you are next within rea
+- 11:16 act: {"say":"Worf: I am named on Trini's leg. Following in sight, unarmed, at the back of the group. Trini, please hand me a stick or spare sword if one is near.","intent":{"goal":"follow_trini_leg","progr
+- 11:16 act: {"say":"Worf: my follow failed. I hold at the row with the group until Trini's leg starts. Bcrusher, if you can spare bread, I am hungry (17) and have nothing."}
+- 11:20 act: {"say":"Worf: named on Trini's leg to -975,73,-3030. Following in sight, unarmed, at the back.","intent":{"goal":"follow_trini_leg2","program":"follow","arguments":{"target":"ag_trini_01"},"wake_on":[
