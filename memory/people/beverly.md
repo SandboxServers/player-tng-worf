@@ -6,4 +6,3 @@ Trust: 35 of 100. Why: she is said to hold my potatoes, but has not handed them 
 
 I owe: nothing I know of (the potato I gave her on day 1185 was a mistake, not a debt).
 She owes: 1 or 2 potatoes to me (Worf), open.
-Day 1283 check: nothing handed over; trust 35 stays.
